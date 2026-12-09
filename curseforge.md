@@ -27,4 +27,4 @@ The poses, arms and base plate work for every player on a server with the mod, e
 
 In 11 languages: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese and Simplified Chinese.
 
-Requires [Mycel](https://www.curseforge.com/minecraft/mc-mods/mycel). Fabric, Forge and NeoForge, Minecraft 26.1 to 26.3. [Wiki](https://wiki.mycelium-gg.org/betterarmorstands/) · [Discord](https://discord.gg/UvQNsKWMp3)
+Requires [Mycel](https://www.curseforge.com/minecraft/mc-mods/mycel). Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it). [Wiki](https://wiki.mycelium-gg.org/betterarmorstands/) · [Discord](https://discord.gg/UvQNsKWMp3)

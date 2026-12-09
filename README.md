@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/better-armorstands"><img src="https://img.shields.io/curseforge/dt/1783686?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
-  <a href="https://www.curseforge.com/minecraft/mc-mods/better-armorstands/files"><img src="https://img.shields.io/badge/Minecraft-26.1%20--%2026.3-62B47A?style=flat-square" alt="Minecraft 26.1 to 26.3"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/better-armorstands/files"><img src="https://img.shields.io/badge/Minecraft-26.1%20--%2026.4-62B47A?style=flat-square" alt="Minecraft 26.1 to 26.4"></a>
   <img src="https://img.shields.io/badge/loaders-Fabric%2C%20Forge%2C%20NeoForge-1E88E5?style=flat-square" alt="Fabric, Forge, NeoForge">
   <img src="https://img.shields.io/badge/side-client%20%2B%20server-8E44AD?style=flat-square" alt="Client and server">
   <img src="https://img.shields.io/badge/Java-25-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 25">
@@ -21,7 +21,7 @@
 
 ![Behavior](https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/0aaeb5cda03d/docs/img/banners/behavior.svg)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/0aaeb5cda03d/docs/img/banners/behavior-box.svg" alt="Poses: Sneak + right-click a stand with an empty hand to switch to the next of the 13 Bedrock poses: Default, No pose, Solemn, Athena, Brandish, Honor, Entertain, Salute, Riposte, Zombie, Can-can A, Can-can B, Hero. The action bar names the new pose. Redstone: When the redstone signal next to a stand changes, the strength picks the pose (1 = No pose ... 12 = Hero, 13 and up wrap around). A steady " width="100%">
+<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/main/docs/img/banners/behavior-box.svg" alt="Poses: Sneak + right-click a stand with an empty hand to switch to the next of the 13 Bedrock poses: Default, No pose, Solemn, Athena, Brandish, Honor, Entertain, Salute, Riposte, Zombie, Can-can A, Can-can B, Hero. The action bar names the new pose. Redstone: When the redstone signal next to a stand changes, the strength picks the pose (1 = No pose ... 12 = Hero, 13 and up wrap around). A steady " width="100%">
 
 ![Anonymous stats](https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/0aaeb5cda03d/docs/img/banners/anonymous-stats.svg)
 
