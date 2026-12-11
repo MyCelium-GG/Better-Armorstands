@@ -24,7 +24,7 @@ public final class BetterArmorstandsMod {
     /** Texts in each player's language (assets/betterarmorstands/lang). */
     public static final ModLang LANG = ModLang.of("betterarmorstands", BetterArmorstandsMod.class);
 
-    public static final ModMetadata META = ModMetadata.builder(ID, "Better Armorstands", "1.2.1")
+    public static final ModMetadata META = ModMetadata.builder(ID, "Better Armorstands", "1.2.2")
             .author("MyCelium")
             .website("https://www.curseforge.com/minecraft/mc-mods/better-armorstands")
             .updateUrl("https://wiki.mycelium-gg.org/updates/betterarmorstands.json")
