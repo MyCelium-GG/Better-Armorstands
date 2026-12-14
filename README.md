@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/0aaeb5cda03d/docs/img/banners/header.svg" alt="Better Armorstands" width="100%">
-</p>
+![Better Armorstands](docs/img/page/title.png)
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/better-armorstands"><img src="https://img.shields.io/curseforge/dt/1783686?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
@@ -13,24 +11,76 @@
   <a href="https://github.com/MyCelium-GG/Better-Armorstands/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MyCelium-GG/Better-Armorstands?style=flat-square&color=F2C14E" alt="License"></a>
 </p>
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/efc7318d9e91/docs/img/banners/mycel-required.svg" alt="Mycel is required: this mod needs the Mycel library to run. Install Mycel next to it, for the same Minecraft version and loader. Download it from CurseForge." width="100%"></a>
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/betterarmorstands/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
 
-![About the mod](https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/0aaeb5cda03d/docs/img/banners/about-the-mod.svg)
+![Three armor stands without base plates in diamond, netherite and gold armor, posed Honor, Salute and Hero](docs/img/page/display.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/0aaeb5cda03d/docs/img/banners/about.svg" alt="Better Armorstands The 13 poses from Bedrock Edition, arms on every new stand, hold R and move the mouse to turn one, shears for the base plate, and a cleaner look. Runs on the server: players without the mod still get the poses, arms and base plate; with the mod on the client too they also get R, the pose preview and the new texture." width="100%">
+![What it does](docs/img/page/h-what-it-does.png)
 
-![Behavior](https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/0aaeb5cda03d/docs/img/banners/behavior.svg)
+Armor stands in Java Edition just stand there, without arms and in one stiff pose. Bedrock Edition has 13 poses. This mod brings all of them to Java, gives every new stand arms, and lets you turn a stand properly.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/main/docs/img/banners/behavior-box.svg" alt="Poses: Sneak + right-click a stand with an empty hand to switch to the next of the 13 Bedrock poses: Default, No pose, Solemn, Athena, Brandish, Honor, Entertain, Salute, Riposte, Zombie, Can-can A, Can-can B, Hero. The action bar names the new pose. Redstone: When the redstone signal next to a stand changes, the strength picks the pose (1 = No pose ... 12 = Hero, 13 and up wrap around). A steady " width="100%">
+![13 poses](docs/img/page/h-13-poses.png)
 
-![Anonymous stats](https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/0aaeb5cda03d/docs/img/banners/anonymous-stats.svg)
+Sneak and right-click a stand with an empty hand to switch to the next pose: Solemn, Athena, Brandish, Honor, Entertain, Salute, Riposte, Zombie, Can-can, Hero and more. While you sneak and look at a stand, you see its pose and the next one.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/0aaeb5cda03d/docs/img/banners/anonymous-stats-box.svg" alt="Better Armorstands sends anonymous stats (which poses get used, how often stands are turned, the settings, and errors in its own code) to its FastStats project through Mycel. It follows Mycel's choice exactly: the one-time screen in your own game, shareStats / shareErrors in config/mycel.json on servers." width="100%">
+Redstone works too. The strength of the signal next to a stand picks its pose, so your stands can move on their own.
 
-![Three armor stands without base plates in diamond, netherite and gold armor](https://wiki.mycelium-gg.org/betterarmorstands/img/display.png)
+![All 13 armor stand poses side by side, some stands in iron, gold, diamond and netherite armor](docs/img/page/poses.png)
 
-![Configuration](https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/0aaeb5cda03d/docs/img/banners/configuration.svg)
+![Turn them with R](docs/img/page/h-turn-them-with-r.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/0aaeb5cda03d/docs/img/banners/configuration-table.svg" alt="Configuration table: enabled, true, Master switch.; sneakPoses, true, Sneak + right-click switches poses.; redstonePoses, true, Redstone signals pick poses.; armsByDefault, true, New armor stands have arms.; shearsBasePlate, true, Shears toggle the base plate.; allowTurning, true, Players with the mod may turn stands with R." width="100%">
+Look at a stand, hold **R** and move your mouse. The stand turns smoothly while your camera stays still. Sneak to turn in clean 15 degree steps.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Better-Armorstands/0aaeb5cda03d/docs/img/banners/configuration-box.svg" alt="Reload live with /mycel reload betterarmorstands." width="100%">
+![Cleaner displays](docs/img/page/h-cleaner-displays.png)
+
+Click a stand with shears to take off its base plate, and click again to bring it back. Stands also get a nicer texture of warm oak with a polished stone base.
+
+![A vanilla armor stand without arms next to one with arms](docs/img/page/arms.png)
+
+![On servers](docs/img/page/h-on-servers.png)
+
+With the mod on the server, every player can use poses, arms and the base plate trick, even without the mod. Players who install it too also get R, the pose preview and the new texture.
+
+![How to install](docs/img/page/h-how-to-install.png)
+
+Put Better Armorstands and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. On a server, install it there. Players can add it to their own game for turning, the preview and the new texture.
+
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
+
+![Settings](docs/img/page/h-settings.png)
+
+The settings are in `config/betterarmorstands.json`. You can also change them in game: from the mod list, on Fabric with Mod Menu, or with `/mycel set betterarmorstands`.
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| `enabled` | `true` | Master switch for the whole mod. |
+| `sneakPoses` | `true` | Sneak + right-click with an empty hand switches to the next pose. |
+| `redstonePoses` | `true` | A changing redstone signal next to a stand picks a pose by its strength. |
+| `armsByDefault` | `true` | New armor stands have arms. Existing stands are not changed either way. |
+| `shearsBasePlate` | `true` | Right-clicking with shears removes or brings back the base plate. |
+| `allowTurning` | `true` | Players with the mod may turn stands by holding R. |
+
+![Anonymous stats](docs/img/page/h-anonymous-stats.png)
+
+Better Armorstands can send anonymous stats and errors in its own code. In your own game a screen asks you first, and nothing is sent before you agree. On servers it is on unless the owner sets `shareStats` and `shareErrors` to `false` in `config/mycel.json`. Nothing is sent on the very first start. [What is sent](https://wiki.mycelium-gg.org/privacy#stats-betterarmorstands)
+
+Every detail is on the wiki.
+
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/betterarmorstands/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
+
+![More from MyCelium](docs/img/page/h-more-from-mycelium.png)
+
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/more-beacon-colors"><img src="docs/img/page/b-more-beacon-colors.png" alt="More Beacon Colors" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/colored-nether-portal"><img src="docs/img/page/b-colored-nether-portals.png" alt="Colored Nether Portals" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/better-pets"><img src="docs/img/page/b-better-pets.png" alt="Better Pets" height="45"></a>
+</p>
